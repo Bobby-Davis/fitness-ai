@@ -1,0 +1,12 @@
+# Do not allow Git to track our .env file.
+# This is important because .env will contain secret information,
+# such as our OpenAI API key.
+.env
+
+# Do not track our virtual environment.
+# Other developers can recreate it by installing the project's dependencies.
+venv/
+
+# Python automatically creates this folder to cache compiled Python files.
+# It is generated automatically, so we don't need it in Git.
+__pycache__/
